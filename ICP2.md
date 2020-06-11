@@ -14,6 +14,7 @@ To understand the basics of Loops, List, Tuples, Functions in python #Tasks
 2. jupyter notebook 
 
 **Tasks performed:**
+
 **1.Loops(general loop and comprehensive loop)**
 
 **2.Use of function from a main method and print alternative characters.**
