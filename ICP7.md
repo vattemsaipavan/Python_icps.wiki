@@ -42,9 +42,10 @@ In this lesson, we will focus on text processing like unigram, bigram, trigram, 
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/ICP7/Documentation/O6.PNG)
 
 **b. Stemming**
+
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/ICP7/Documentation/O7.PNG)
 
-**c. Lemmatization **
+**c. Lemmatization**
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/ICP7/Documentation/O8.PNG)
 
 **d. Trigram**
