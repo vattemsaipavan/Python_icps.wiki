@@ -11,3 +11,5 @@ Welcome to the Python_icps wiki!
 **ICP5 Wiki Page - [https://github.com/vattemsaipavan/Python_icps/wiki/ICP5](https://github.com/vattemsaipavan/Python_icps/wiki/ICP5)**
 
 **ICP6 Wiki Page - [https://github.com/vattemsaipavan/Python_icps/wiki/ICP-6](https://github.com/vattemsaipavan/Python_icps/wiki/ICP-6)**
+
+**ICP7 Wiki Page - [https://github.com/vattemsaipavan/Python_icps/wiki/ICP7](https://github.com/vattemsaipavan/Python_icps/wiki/ICP7)**
