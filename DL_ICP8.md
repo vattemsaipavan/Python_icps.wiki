@@ -19,10 +19,11 @@ In this lesson, we are going to have an introduction to Deep Learning programmin
 Loading the diabetes dataset and splitting data to train and test
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP8/Documentation/O1.PNG)
 
-Building a neural network and fitting into the model
+Building a neural network and fitting into the mode
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP8/Documentation/O2.PNG)
 
 Showing the result as Summary, loss, and accuracy.
+
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP8/Documentation/O3.PNG)
 
 **Note:**
@@ -37,6 +38,7 @@ Loading the features, encoding the dependent variable and converting into numeri
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP8/Documentation/O5.PNG)
 
 Showing the result as Summary, loss, and accuracy
+
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP8/Documentation/O6.PNG)
 
 **3. Normalize the data before feeding the data to the model and check how the normalization change your accuracy**
@@ -48,4 +50,5 @@ Loading the features, encoding the dependent variable and converting into numeri
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP8/Documentation/O8.PNG)
 
 Showing the result as Summary, loss, and accuracy
+
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP8/Documentation/O9.PNG)
