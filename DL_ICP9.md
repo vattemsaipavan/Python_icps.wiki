@@ -40,3 +40,5 @@ In this lesson, we are going to discuss neural Network, Backpropagation, Activat
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP9/Documentation/15.PNG)
 
 
+**Video Link - [https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fdd99bfd-620b-4cc5-b6e4-abf3013850d3](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fdd99bfd-620b-4cc5-b6e4-abf3013850d3)**
+
