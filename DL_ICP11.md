@@ -1,5 +1,7 @@
 ## **Deep Learning Machine Learning Concepts**
 
+
+## Google Colab Code Link - [https://colab.research.google.com/drive/1PRqcMQUn09i7WFV8GlFx4NUpCr-pUirt?usp=sharing](https://colab.research.google.com/drive/1PRqcMQUn09i7WFV8GlFx4NUpCr-pUirt?usp=sharing)
 ### **Objective**
 
 In this lesson, we are going to discuss Image classification with CNN.
@@ -87,3 +89,4 @@ From the above figures, it is clear that the model is having great loss than acc
 
 
 **Video Link - [https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e77a2866-65a3-4ad1-8293-abfa01383a2a](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e77a2866-65a3-4ad1-8293-abfa01383a2a)**
+
