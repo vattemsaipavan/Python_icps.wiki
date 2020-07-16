@@ -84,3 +84,6 @@ From the above figures, it is clear that the model is having great loss than acc
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP11/Documentation/10.PNG)
 
 ![](https://github.com/vattemsaipavan/Python_icps/blob/master/DL_ICP11/Documentation/11.PNG)
+
+
+**Video Link - [https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e77a2866-65a3-4ad1-8293-abfa01383a2a](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e77a2866-65a3-4ad1-8293-abfa01383a2a)**
